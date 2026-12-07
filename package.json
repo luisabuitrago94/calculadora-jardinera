@@ -1,0 +1,7 @@
+{
+  "name": "calculadora-jardinera-madera",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Aplicación estática para modelar y estimar costos de una jardinera de madera",
+  "scripts": { "start": "node server.js" }
+}
